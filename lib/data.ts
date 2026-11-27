@@ -13,9 +13,9 @@ export const SITE = {
   tagline: "The interpretive layer for onchain activity.",
   description:
     "Owl is an AI agent that turns raw onchain activity into clear, verifiable insight. Paste any Ethereum wallet or token and read what it did, in plain English.",
-  url: env(process.env.NEXT_PUBLIC_APP_URL) ?? "http://localhost:3000",
-  x: env(process.env.NEXT_PUBLIC_X_URL),
-  xHandle: env(process.env.NEXT_PUBLIC_X_HANDLE),
+  url: env(process.env.NEXT_PUBLIC_APP_URL) ?? "https://www.owlxyz.site",
+  x: env(process.env.NEXT_PUBLIC_X_URL) ?? "https://x.com/Owldevv",
+  xHandle: env(process.env.NEXT_PUBLIC_X_HANDLE) ?? "@Owldevv",
   chain: "Ethereum",
   launchpad: "Programmable",
   launchpadUrl: "https://programmable.market",
