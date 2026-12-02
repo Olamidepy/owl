@@ -49,6 +49,6 @@ show("Mainnet sent", find(s, "mainnetTransactionsSent"));
 show("Failure", find(s, "failure"));
 const url = find(s, "walletHandoffUrl");
 console.log();
-if (url) console.log("Signing link (open this exact link, connect 0xE10f…e7CB):\n  " + url);
+if (url) console.log("Signing link (open this exact link, connect 0xc7b9…1FE4):\n  " + url);
 else console.log("No signing link yet. Programmable shows it once the launch is ready to sign.\nFull details are in ~/owl-launch/status.json");
 '

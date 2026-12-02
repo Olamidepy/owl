@@ -17,7 +17,7 @@ import { pathToFileURL } from "node:url";
 
 // ─── Owl launch settings ───────────────────────────────────
 const LAUNCH = {
-  launchWallet: "0xE10fE8B6713d21135d3cd152b8FDfDBEb6bce7CB",
+  launchWallet: "0xc7b9edcCD990fab01f82fC17AF4d475dAf4D1FE4",
   name: "Owl",
   symbol: "OWL",
   description:

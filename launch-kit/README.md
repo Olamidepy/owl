@@ -7,7 +7,7 @@ programmable.market after review.
 | Setting | Value |
 |---|---|
 | Token | Owl (OWL), 1,000,000,000 supply |
-| Launch / dev wallet | `0xE10fE8B6713d21135d3cd152b8FDfDBEb6bce7CB` |
+| Launch / dev wallet | `0xc7b9edcCD990fab01f82fC17AF4d475dAf4D1FE4` |
 | Fees | 4.7% creator + 0.3% Programmable, on buys and sells, fixed forever |
 | First buy | about $2 of ETH |
 | Opening FDV | about $17,000 (Programmable floor $15,000) |
