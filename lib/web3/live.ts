@@ -6,7 +6,7 @@ import { useReadContract } from "wagmi";
 import { TOKEN } from "@/lib/data";
 import { CHAIN } from "@/lib/web3/config";
 
-/** The official Uniswap v4 pool from the Programmable launch: ETH / token, hook pool. */
+/** The official Uniswap v4 pool for $OWL: ETH / token, hook pool. */
 export const POOL_KEY = TOKEN.address && TOKEN.hook
   ? ({
       currency0: zeroAddress as Address,

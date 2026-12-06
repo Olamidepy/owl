@@ -16,13 +16,14 @@ export const SITE = {
   url: env(process.env.NEXT_PUBLIC_APP_URL) ?? "https://www.owlxyz.site",
   x: env(process.env.NEXT_PUBLIC_X_URL) ?? "https://x.com/Owldevv",
   xHandle: env(process.env.NEXT_PUBLIC_X_HANDLE) ?? "@Owldevv",
-  chain: "Ethereum",
-  launchpad: "Programmable",
-  launchpadUrl: "https://programmable.market",
+  /** Where $OWL trades. Owl itself still reads Ethereum wallets. */
+  chain: "Robinhood Chain",
+  launchpad: "Robinhood Chain",
+  launchpadUrl: "https://robinhood.com/us/en/support/articles/robinhood-chain-mainnet/",
 } as const;
 
 /**
- * $OWL comes from the Programmable launch. Addresses stay empty until the launch is final,
+ * $OWL launches on Robinhood Chain. Addresses stay empty until the launch is final,
  * so the site never shows an address scammers could copy before then.
  */
 const tokenAddress = addr(process.env.NEXT_PUBLIC_OWL_TOKEN_ADDRESS);
@@ -45,7 +46,7 @@ export const TOKEN = {
   minFdvUsd: 15_000,
   creatorFee: Number(process.env.NEXT_PUBLIC_CREATOR_FEE || 4.7),
   platformFee: 0.3,
-  coinPage: env(process.env.NEXT_PUBLIC_PROGRAMMABLE_COIN_URL),
+  coinPage: env(process.env.NEXT_PUBLIC_OWL_COIN_URL),
   etherscan: tokenAddress ? `https://etherscan.io/token/${tokenAddress}` : undefined,
   dexscreener: tokenAddress ? `https://dexscreener.com/ethereum/${tokenAddress}` : undefined,
   uniswap: tokenAddress ? `https://app.uniswap.org/swap?chain=mainnet&inputCurrency=NATIVE&outputCurrency=${tokenAddress}` : undefined,

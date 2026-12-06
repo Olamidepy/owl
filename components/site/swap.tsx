@@ -41,7 +41,7 @@ function TokenPill({ eth }: { eth: boolean }) {
 
 /**
  * Trade card. Reads the live price from the official Uniswap v4 pool.
- * Orders are placed on Programmable (the only router allowed during launch protection) or Uniswap.
+ * Orders open on the $OWL coin page or Uniswap.
  */
 export function Swap() {
   const [side, setSide] = React.useState<"buy" | "sell">("buy");

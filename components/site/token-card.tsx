@@ -13,7 +13,7 @@ export function TokenCard() {
     { label: "Pool hook", value: TOKEN.hook },
   ];
   const links = [
-    { label: SITE.launchpad, href: TOKEN.coinPage },
+    { label: "Trade", href: TOKEN.coinPage },
     { label: "Etherscan", href: TOKEN.etherscan },
     { label: "DEX Screener", href: TOKEN.dexscreener },
   ].filter((l): l is { label: string; href: string } => Boolean(l.href));
